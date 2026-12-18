@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/github/license/smkent/net)](https://github.com/smkent/net/blob/main/COPYING)
 [![CI](https://github.com/smkent/net/actions/workflows/ci.yaml/badge.svg)](https://github.com/smkent/net/actions/workflows/ci.yaml)
-[![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovatebot)](https://renovatebot.com)
+[![Renovate](https://img.shields.io/badge/renovate-enabled-brightgreen?logo=renovate&logoColor=white)](https://renovatebot.com)
 [![GitHub stars](https://img.shields.io/github/stars/smkent/net?style=social)](https://github.com/smkent/net)
 
 ## Usage notes
